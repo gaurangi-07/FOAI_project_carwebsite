@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-orbitron: var(--font-orbitron);
+  --font-rajdhani: var(--font-rajdhani);
+
+  --color-bugatti-black: #1a1a1a;
+  --color-bugatti-blue: #0047AB;
+  --color-bugatti-accent-blue: #1F75FE;
+  --color-carbon-gray: #2a2a2a;
+}
+
+/* Custom Utilities if needed, though Tailwind v4 handles most via theme */
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 10px rgba(31, 117, 254, 0.5);
+  }
+}
+
+body {
+  background-color: var(--color-bugatti-black);
+  color: white;
+  font-family: var(--font-rajdhani), sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-orbitron), sans-serif;
+}
